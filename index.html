@@ -235,9 +235,9 @@
             </div>
         </div>
         <div class="row section-row">
-          <div class="col-md-12">
+          <div class="col-md-12" id="quotes">
             <p><span class="quote-text">"Once again I had to put myself in a vulnerable position in order to become stronger."</span> ― Cédric Villani, Birth of a Theorem: A Mathematical Adventure</p>
-            <p lang="fr"><span class="quote-text">«&nbsp;La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.&nbsp;»</span> ― Albert Camus, Le Mythe de Sisyphe</p>
+            <p lang="fr" hidden><span class="quote-text">«&nbsp;La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.&nbsp;»</span> ― Albert Camus, Le Mythe de Sisyphe</p>
           </div>
         </div>
       
@@ -254,6 +254,12 @@
     const photos = ['PKU.jpg', 'GT.jpg', 'uchi.jpg', 'sjc.jpg'];
     const photoIndex = Math.floor(Math.random() * photos.length);
     document.getElementById('JPG').src = photos[photoIndex];
+
+    const quotes = document.querySelectorAll('#quotes > p');
+    const quoteIndex = Math.floor(Math.random() * quotes.length);
+    quotes.forEach((quote, index) => {
+      quote.hidden = index !== quoteIndex;
+    });
   </script>
 </body>
 </html>
