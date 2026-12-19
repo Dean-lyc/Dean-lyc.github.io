@@ -10,252 +10,165 @@
   <title>Yucong Liu</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <link href='https://fonts.googleapis.com/css?family=Merienda One' rel='stylesheet'>
-  <link href='https://fonts.googleapis.com/css?family=Oleo Script Swash Caps' rel='stylesheet'>
-  <link href='https://fonts.googleapis.com/css?family=Great Vibes' rel='stylesheet'>
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <style>
-  .section-row {
-    margin-bottom: 40px;
-  }
-
-  #publications,
-  #reading {
-    font-size: 22px;
-  }
-
-  .sidebar-block {
-    margin-bottom: 24px;
-  }
-
-  .bio {
-    margin-top: 3%;
-    text-align: justify;
-  }
-
-  .paper-list {
-    list-style: none;
-    margin: 8px 0 16px;
-    padding: 0;
-  }
-
-  .paper + .paper {
-    margin-top: 16px;
-  }
-
-  .paper > .paper-meta {
-    margin-top: 2px;
-    color: #555;
-  }
-
-  .paper-venue {
-    display: block;
-  }
-
-  .quote-text {
-    font-family: 'Bradley Hand', cursive;
-    font-size: 18px;
-  }
-</style>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap">
 </head>
 <body>
+  <header class="masthead">
+    <h1>Yucong Liu</h1>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="#publications">Publications</a>
+      <!-- <a href="CV.pdf">CV</a> -->
+    </nav>
+  </header>
 
-<!-- Navigation -->
-	<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
-	  <div class="container">
-		<div class="navbar-header">
-		  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-		</div>
+  <main>
+    <div class="opening">
+      <button class="photograph" type="button" aria-label="Show the next photograph" aria-describedby="JPG" disabled>
+        <img id="JPG" src="GT.jpg" width="1200" height="900" loading="lazy"
+             alt="A lamp and tree branches against a pink Georgia Tech sunset">
+      </button>
 
-		<!-- Collect the nav links, forms, and other content for toggling -->
-		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-		  <ul class="nav navbar-nav">
-				  <li><a href="index.html">Home</a></li>
-				  <li><a href="#publications">Publications</a></li> 
-          <li><a href="#reading">Reading List</a></li>
-				  <!-- <li><a href="CV.pdf">CV </a></li>  -->
-		  </ul>
-		</div>
-	  </div>
-	</nav>
-  
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row section-row">
-
-            <!-- Entries Column -->
-            <div class="col-md-8" style="margin-bottom: 20px">
-                
-                <!-- Main Image -->
-                <img class="img-responsive" src="" alt="" id="JPG"><br>
-                
-                <div style="margin-top:3%; text-align:justify;">    
-                I am currently a Machine Learning Ph.D student at Georgia Tech, advised by <a href="https://research.gatech.edu/people/vladimir-koltchinskii" target="_blank">Vladimir Koltchinskii</a> and  <a href="https://f-t-s.github.io" target="_blank">Florian Sch&aumlffer</a>. </p>
-                My research mainly focus on 
-                <ul>
-                  <li>High dimensional and infinite dimensional statistics</li>
-                  <li>Randomized numerical linear algebra</li>
-                  <li>Mathematical perspective of modern machine learning models</li>
-                  <li>Sampling and Optimization</li>
-                  <li>Ai4Math, Mathematical proof generating and Lean code auto-revision</li>
-                </ul>
-					      Before joining Gerogia Tech, I obtained my MS degree in Statistics at the University of Chicago, under the supervision of <a href="https://www.stat.uchicago.edu/~lekheng/index.html" target="_blank"> Lek-Heng Lim </a> and <a href="https://www.alexanderstrang.com" target="_blank"> Alexander Strang</a>. I received my bachelor's degrees from the School of EECS and the School of Mathematical Science at Peking University. </p>
-                            
-                </div> 
-            </div> 
-             
-            <!-- <div class="col-md-8" style="height: 95vh;"> -->
-               
-            <!-- Contact Info on the Sidebar -->
-            <div class="col-md-4">
-                <div style="font-family: 'Great Vibes'; font-size: 32px;"><b>Yucong Liu</b></div><br>
-                <p><b>yucongliu@gatech.edu</b><br>
-                <p>School of Mathematics<br>
-                Georgia Institute of Technology<br>
-                686 Cherry Street<br>
-                Atlanta<br>
-                USA<br>
-                </p>
-            </div>
-            
-            
-            <!-- Links on the Sidebar -->
-            <div class="col-md-4" style="margin-top:2%">
-              <dd><a href="https://scholar.google.com/citations?hl=zh-CN&user=JPPIYPwAAAAJ" target="_blank">Google Scholar</a></dd> 
-              <!-- <dd><a href="#">Twitter</a></dd>
-              <dd><a href="#">LinkedIn</a></dd> -->
-            </div>
-            
+      <aside class="photo-sidebar">
+        <address>
+          <p>School of Mathematics<br>Georgia Institute of Technology</p>
+          <p class="street">686 Cherry Street<br>Atlanta, USA</p>
+          <div class="contact-links">
+            <a href="mailto:yucongliu@gatech.edu">yucongliu@gatech.edu</a>
+            <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=JPPIYPwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
           </div>
-          <div class="row section-row">
-            <!-- Publications -->
-            <div class="col-md-8" style="margin-top: 60px;margin-bottom: 60px;">    
-                <h2 id="publications" style="font-family: 'Merienda One'">Publications</h2>
-                
-                <strong >Published Articles</strong><br/>
-                <ul class="paper-list" role="list">
-                  <li class="paper">
-                    <a href="https://neurips.cc/virtual/2026/poster/149463" target="_blank">Debiasing Sketched Ridge Regression: A Functional Estimation Perspective</a>
-                    <div class="paper-meta">
-                      <strong>Yucong Liu</strong>, Florian Schäfer
-                      <span class="paper-venue"><i>NeurIPS 2026</i></span>
-                    </div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://epubs.siam.org/doi/abs/10.1137/22M153330X" target="_blank">Path-following methods for Maximum a Posteriori estimators in Bayesian hierarchical models</a>
-                    <div class="paper-meta">
-                      Zilai Si, <strong>Yucong Liu</strong>, Alexander Strang
-                      <span class="paper-venue"><i>SIAM Journal on Optimization</i></span>
-                    </div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://arxiv.org/abs/2310.14394" target="_blank">Neural Networks are Integrable</a>
-                    <div class="paper-meta">
-                      <strong>Yucong Liu</strong>
-                      <span class="paper-venue"><i>International Conference on Scientific Computing and Machine Learning 2024</i> [Oral]</span>
-                    </div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://www.sciencedirect.com/science/article/pii/S106352032300088X" target="_blank">LU decomposition and Toeplitz decomposition of a neural network</a>
-                    <div class="paper-meta">
-                      <strong>Yucong Liu</strong>, Simiao Jiao, Lek-Heng Lim
-                      <span class="paper-venue"><i>Applied and Computational Harmonic Analysis</i></span>
-                    </div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://www.sciencedirect.com/science/article/pii/S0925231223002515" target="_blank">Hessian regularization of deep neural networks: A novel approach based on stochastic estimators of Hessian trace</a>
-                    <div class="paper-meta">
-                      <strong>Yucong Liu</strong>, Shixing Yu, Tong Lin
-                      <span class="paper-venue"><i>Neurocomputing</i></span>
-                    </div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26256" target="_blank">GraphPrompt: Graph-Based Prompt Templates for Biomedical Synonym Prediction</a>
-                    <div class="paper-meta">
-                      Hanwen Xu, Jiayou Zhang, Zhirui Wang, Shizhuo Zhang, Megh Bhalerao, <strong>Yucong Liu</strong>, Dawei Zhu, Sheng Wang
-                      <span class="paper-venue"><i>AAAI 2023</i></span>
-                    </div>
-                  </li>
-                </ul>
-            
-                <strong>Preprint</strong><br/>
-                <ul class="paper-list" role="list">
-                <!-- <li class="paper" words="add, your, keywords, here"> Ruizheng Bai, <strong>Yucong Liu</strong>, Qingyao Sun, David SeWell, Alexander Strang
-                  <a href="#"> Functional Principal Trade-off Analysis: Universal Approximation via Disc Game Embedding</a>
-                </li> -->
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://www.arxiv.org/abs/2408.09624" target="_blank">Attention is a smoothed cubic spline</a>
-                    <div class="paper-meta">Zehua Lai, Lek-Heng Lim, <strong>Yucong Liu</strong></div>
-                  </li>
-                  <li class="paper" words="add, your, keywords, here">
-                    <a href="https://arxiv.org/abs/2211.15809" target="_blank">On the Utility Recovery Incapability of Neural Net-based Differential Private Tabular Training Data Synthesizer under Privacy Deregulation</a>
-                    <div class="paper-meta"><strong>Yucong Liu</strong>, Chi-Hua Wang, Guang Cheng</div>
-                  </li>
-                
-                </ul>
-            </div>
-          </div>
-          <div class="row section-row">
-            <!-- Reading List -->
-            <div class="col-md-8" style="margin-top: 20px;">
-              <h2 id="reading"  style="font-family: 'Merienda One'">Reading List</h2>
-              <li class="book" words="ID" >
-                <a href="https://www.cambridge.org/core/books/mathematical-foundations-of-infinitedimensional-statistical-models/C9731BF27A4CDBDB297404EBF1B7820E" target="_blank">Mathematical Foundations of Infinite-Dimensional Statistical Models</a>
-                Evarist Giné, Richard Nickl
-              </li>
-              <li class="book" words="HD" > 
-                <a href="https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html" target="_blank">High-Dimensional Probability</a>
-                Roman Vershynin
-              </li>
-              <li class="book" words="HD" > 
-                <a href="https://www.cambridge.org/core/journals/acta-numerica/article/randomized-numerical-linear-algebra-foundations-and-algorithms/4486926746CFF4547F42A2996C7DC09C" target="_blank">Randomized numerical linear algebra: Foundations and algorithms</a>
-                Per-Gunnar Martinsson and Joel A. Tropp
-              </li>
-              <li class="book" words="HD" > 
-                <a href="https://tropp.caltech.edu/notes/Tro20-Randomized-Algorithms-LN.pdf" target="_blank">Randomized Algorithms for Matrix Computations</a>
-                Joel A. Tropp 
-              </li>
-              <li class="book" words="HD" > 
-                <a href="https://epubs.siam.org/doi/book/10.1137/1.9781611977738" target="_blank">Mathematical Theory of Finite Elements</a>
-                Leszek F. Demkowicz
-              </li>
-              <li class="book" words="HD" > 
-                <a href="https://link.springer.com/book/10.1007/978-3-662-03718-8" target="_blank">Real Algebraic Geometry</a>
-                Jacek Bochnak , Michel Coste , Marie-Françoise Roy
-              </li>
-            </div>
+        </address>
+
+        <div id="quotes">
+          <figure>
+            <blockquote>“Once again I had to put myself in a vulnerable position in order to become stronger.”</blockquote>
+            <figcaption>― Cédric Villani <cite>Birth of a Theorem: A Mathematical Adventure</cite></figcaption>
+          </figure>
+          <figure lang="fr" hidden>
+            <blockquote>«&nbsp;La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.&nbsp;»</blockquote>
+            <figcaption>― Albert Camus <cite>Le Mythe de Sisyphe</cite></figcaption>
+          </figure>
         </div>
-        <div class="row section-row">
-          <div class="col-md-12" id="quotes">
-            <p><span class="quote-text">"Once again I had to put myself in a vulnerable position in order to become stronger."</span> ― Cédric Villani, Birth of a Theorem: A Mathematical Adventure</p>
-            <p lang="fr" hidden><span class="quote-text">«&nbsp;La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. Il faut imaginer Sisyphe heureux.&nbsp;»</span> ― Albert Camus, Le Mythe de Sisyphe</p>
-          </div>
-        </div>
-      
-        
-
-
+      </aside>
     </div>
-    <!-- /.container -->
-    
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
-  
-  <script>
-    const photos = ['PKU.jpg', 'GT.jpg', 'uchi.jpg', 'sjc.jpg'];
-    const photoIndex = Math.floor(Math.random() * photos.length);
-    document.getElementById('JPG').src = photos[photoIndex];
 
-    const quotes = document.querySelectorAll('#quotes > p');
+    <div class="bio">
+      <p>I am currently a Machine Learning Ph.D student at Georgia Tech, advised by <a href="https://research.gatech.edu/people/vladimir-koltchinskii" target="_blank" rel="noopener">Vladimir Koltchinskii</a> and <a href="https://f-t-s.github.io" target="_blank" rel="noopener">Florian Sch&aumlffer</a>.</p>
+      <p>My research mainly focus on</p>
+      <ul>
+        <li>High dimensional and infinite dimensional statistics</li>
+        <li>Randomized numerical linear algebra</li>
+        <li>Mathematical perspective of modern machine learning models</li>
+        <li>Sampling and Optimization</li>
+        <li>Ai4Math, Mathematical proof generating and Lean code auto-revision</li>
+      </ul>
+      <p>Before joining Gerogia Tech, I obtained my MS degree in Statistics at the University of Chicago, under the supervision of <a href="https://www.stat.uchicago.edu/~lekheng/index.html" target="_blank" rel="noopener">Lek-Heng Lim</a> and <a href="https://www.alexanderstrang.com" target="_blank" rel="noopener">Alexander Strang</a>. I received my bachelor's degrees from the School of EECS and the School of Mathematical Science at Peking University.</p>
+    </div>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <h3>Published Articles</h3>
+      <ul class="paper-list" role="list">
+        <li class="paper">
+          <a href="https://neurips.cc/virtual/2026/poster/149463" target="_blank" rel="noopener">Debiasing Sketched Ridge Regression: A Functional Estimation Perspective</a>
+          <div class="paper-meta">
+            <strong>Yucong Liu</strong>, Florian Schäfer
+            <span class="paper-venue"><i>NeurIPS 2026</i></span>
+          </div>
+        </li>
+        <li class="paper">
+          <a href="https://epubs.siam.org/doi/abs/10.1137/22M153330X" target="_blank" rel="noopener">Path-following methods for Maximum a Posteriori estimators in Bayesian hierarchical models</a>
+          <div class="paper-meta">
+            Zilai Si, <strong>Yucong Liu</strong>, Alexander Strang
+            <span class="paper-venue"><i>SIAM Journal on Optimization</i></span>
+          </div>
+        </li>
+        <li class="paper">
+          <a href="https://arxiv.org/abs/2310.14394" target="_blank" rel="noopener">Neural Networks are Integrable</a>
+          <div class="paper-meta">
+            <strong>Yucong Liu</strong>
+            <span class="paper-venue"><i>International Conference on Scientific Computing and Machine Learning 2024</i> [Oral]</span>
+          </div>
+        </li>
+        <li class="paper">
+          <a href="https://www.sciencedirect.com/science/article/pii/S106352032300088X" target="_blank" rel="noopener">LU decomposition and Toeplitz decomposition of a neural network</a>
+          <div class="paper-meta">
+            <strong>Yucong Liu</strong>, Simiao Jiao, Lek-Heng Lim
+            <span class="paper-venue"><i>Applied and Computational Harmonic Analysis</i></span>
+          </div>
+        </li>
+        <li class="paper">
+          <a href="https://www.sciencedirect.com/science/article/pii/S0925231223002515" target="_blank" rel="noopener">Hessian regularization of deep neural networks: A novel approach based on stochastic estimators of Hessian trace</a>
+          <div class="paper-meta">
+            <strong>Yucong Liu</strong>, Shixing Yu, Tong Lin
+            <span class="paper-venue"><i>Neurocomputing</i></span>
+          </div>
+        </li>
+        <li class="paper">
+          <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26256" target="_blank" rel="noopener">GraphPrompt: Graph-Based Prompt Templates for Biomedical Synonym Prediction</a>
+          <div class="paper-meta">
+            Hanwen Xu, Jiayou Zhang, Zhirui Wang, Shizhuo Zhang, Megh Bhalerao, <strong>Yucong Liu</strong>, Dawei Zhu, Sheng Wang
+            <span class="paper-venue"><i>AAAI 2023</i></span>
+          </div>
+        </li>
+      </ul>
+
+      <h3>Preprints</h3>
+      <ul class="paper-list" role="list">
+        <!-- <li class="paper"> Ruizheng Bai, <strong>Yucong Liu</strong>, Qingyao Sun, David SeWell, Alexander Strang
+          <a href="#"> Functional Principal Trade-off Analysis: Universal Approximation via Disc Game Embedding</a>
+        </li> -->
+        <li class="paper">
+          <a href="https://arxiv.org/abs/2604.15469" target="_blank" rel="noopener">Sample continuation in Bayesian hierarchical model via variational inference</a>
+          <div class="paper-meta"><strong>Yucong Liu</strong>, Zilai Si, Alexander Strang</div>
+        </li>
+        <li class="paper">
+          <a href="https://arxiv.org/abs/2512.07676" target="_blank" rel="noopener">A Bootstrap Perspective on Stochastic Gradient Descent</a>
+          <div class="paper-meta">Hongjian Lan, <strong>Yucong Liu</strong>, Florian Schäfer</div>
+        </li>
+        <li class="paper">
+          <a href="https://www.arxiv.org/abs/2408.09624" target="_blank" rel="noopener">Attention is a smoothed cubic spline</a>
+          <div class="paper-meta">Zehua Lai, Lek-Heng Lim, <strong>Yucong Liu</strong></div>
+        </li>
+        <li class="paper">
+          <a href="https://arxiv.org/abs/2211.15809" target="_blank" rel="noopener">On the Utility Recovery Incapability of Neural Net-based Differential Private Tabular Training Data Synthesizer under Privacy Deregulation</a>
+          <div class="paper-meta"><strong>Yucong Liu</strong>, Chi-Hua Wang, Guang Cheng</div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
+  </footer>
+
+  <script>
+    const photos = [
+      { src: 'PKU.jpg', alt: 'A pagoda and lights reflected in the lake at Peking University' },
+      { src: 'GT.jpg', alt: 'A lamp and tree branches against a pink Georgia Tech sunset' },
+      { src: 'uchi.jpg', alt: 'University of Chicago towers above a street at dusk' },
+      { src: 'sjc.jpg', alt: 'Two paragliders against a blue sky streaked with white clouds' }
+    ];
+    const photoButton = document.querySelector('.photograph');
+    const photo = document.getElementById('JPG');
+    let photoIndex = Math.floor(Math.random() * photos.length);
+
+    function showPhoto() {
+      const { src, alt } = photos[photoIndex];
+      photo.src = src;
+      photo.alt = alt;
+    }
+
+    showPhoto();
+    photo.loading = 'eager';
+    photoButton.disabled = false;
+    photoButton.addEventListener('click', () => {
+      photoIndex = (photoIndex + 1) % photos.length;
+      showPhoto();
+    });
+
+    const quotes = document.querySelectorAll('#quotes > figure');
     const quoteIndex = Math.floor(Math.random() * quotes.length);
     quotes.forEach((quote, index) => {
       quote.hidden = index !== quoteIndex;
