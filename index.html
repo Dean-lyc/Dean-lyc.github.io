@@ -244,25 +244,10 @@
     <!-- Other people may like it too! -->
     <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
   
-</body>
-
-<script type="text/javascript">
-  var currentdate = 0;
-  var image_number = 0;
-  function ImageArray (n) {
-    this.length = n;
-    for (var i =1; i <= n; i++) {
-      this[i] = ' '
-    }
-  }
-  image = new ImageArray(3)
-  image[0] = 'PKU.jpg'
-  image[1] = 'GT.jpg'
-  image[2] = 'uchi.jpg'
-  var rand = 60/image.length
-  function randomimage() {
-     return(image[Math.floor(Math.random() * 3)])
-  }
-  document.getElementById('JPG').src=randomimage();
+  <script>
+    const photos = ['PKU.jpg', 'GT.jpg', 'uchi.jpg', 'sjc.jpg'];
+    const photoIndex = Math.floor(Math.random() * photos.length);
+    document.getElementById('JPG').src = photos[photoIndex];
   </script>
+</body>
 </html>
